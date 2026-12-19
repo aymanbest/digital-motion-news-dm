@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Digital Motion demonstration website -->
+    <meta name="robots" content="noindex, nofollow" data-dm-demo>
+    <script src="dm/dm-config.js?v=e681c21d7a"></script>
+    <script src="dm/dm-demo.js?v=e681c21d7a"></script>
+    <link rel="icon" href="dm/favicon.ico" sizes="48x48" data-dm-demo>
+    <link rel="icon" href="dm/icon.png" sizes="192x192" type="image/png" data-dm-demo>
+    <link rel="apple-touch-icon" href="dm/apple-icon.png" sizes="180x180" data-dm-demo>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Akhbar — démo site d'actualités · Demo by Digital Motion</title>
+<meta name="claude:search" content="Demo news portal for a fictional Moroccan daily called Atlas Akhbar. A homepage with a category bar, breaking news ticker, lead story grid, most-read sidebar, section blocks and a video strip, like a national news site. Teal and orange colours, French copy, sample headlines.">
+<style>
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+</style>
+<style>
+:root{color-scheme:light;--p:#0b5d57;--p2:#073f3b;--a:#ff6a1a;--ink:#16201f;--mut:#5d6b69;--line:#e3e8e7;--bg:#fff;--soft:#f3f6f5}
+*{box-sizing:border-box;min-width:0}
+:root[data-theme]{color-scheme:light}
+button{-webkit-appearance:none;appearance:none;color:inherit;background-color:transparent}
+input,select,textarea{color:inherit;-webkit-text-fill-color:currentColor}
+a:has(>div),a:has(>img),a:has(>h3){display:block}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}a:hover{color:var(--p)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0}
+.dm{background:#111;color:#fff;font-size:13px;text-align:center;padding:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="dm">Site de démonstration · média fictif · réalisé par Digital Motion</div>
+
+<style>
+.top{background:var(--p2);color:#cfe3e1;font-size:13px}
+.top .w{display:flex;justify-content:space-between;gap:12px;padding-block:7px;flex-wrap:wrap}
+.top nav{display:flex;gap:14px}
+.mast .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px;flex-wrap:wrap}
+.logo{font:700 34px/1 "Source Serif 4",serif;color:var(--p);letter-spacing:-.5px}
+.logo b{color:var(--a)}
+.logo small{display:block;font:500 12px Inter;color:var(--mut);margin-top:4px;letter-spacing:0}
+.ad{flex:1;max-width:728px;min-height:70px;border:1px dashed #c9d3d1;display:grid;place-items:center;color:var(--mut);font-size:13px;background:var(--soft)}
+.nav{background:var(--p);position:sticky;top:0;z-index:5}
+.nav .w{display:flex;overflow-x:auto;scrollbar-width:none}
+.nav a{color:#fff;font-weight:600;font-size:15px;padding:13px 14px;white-space:nowrap}
+.nav a:first-child{background:var(--a)}
+.nav a,.tick b{flex:none}
+.nav a:hover{background:var(--p2);color:#fff}
+.tick{border-bottom:1px solid var(--line)}
+.tick .w{display:flex;align-items:center;gap:12px;padding-block:9px;font-size:14px}
+.tick b{background:var(--a);color:#fff;padding:3px 9px;border-radius:3px;white-space:nowrap;font-size:13px}
+.tick .rail{overflow:hidden;white-space:nowrap;flex:1}
+.tick .rail span{display:inline-block;animation:run 40s linear infinite;padding-left:100%}
+@keyframes run{to{transform:translateX(-100%)}}
+</style>
+<div class="top"><div class="w"><span id="date">Samedi 19 décembre 2026</span><nav><a href="#">العربية</a><a href="#">Français</a><a href="#">English</a><a href="#">Contact</a></nav></div></div>
+<header class="mast"><div class="w"><a class="logo" href="#">Atlas<b>Akhbar</b><small>L'actualité du Maroc, en continu</small></a><div class="ad">Espace publicitaire 728 × 90</div></div></header>
+<nav class="nav"><div class="w"><a href="#">À la une</a><a href="#">Politique</a><a href="#">Économie</a><a href="#">Société</a><a href="#">Régions</a><a href="#">Sport</a><a href="#">Culture</a><a href="#">Monde</a><a href="#">Médias</a><a href="#">Vidéos</a><a href="#">Opinions</a></div></nav>
+<div class="tick"><div class="w"><b>Dernières nouvelles</b><div class="rail"><span>Le port de Tanger bat son record de conteneurs · Pluies attendues ce week-end sur le Nord · Le tramway de Rabat prolongé jusqu'à Témara · Coupe régionale : qualification en demi-finale · Exportations agricoles en hausse au troisième trimestre</span></div></div></div>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:28px;padding-block:24px}
+.lead{display:block;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:16/10;color:#fff}
+.lead div{position:absolute;inset:auto 0 0 0;padding:22px;background:linear-gradient(transparent,rgba(0,0,0,.82))}
+.lead h1{font-size:clamp(24px,3.2vw,38px)}
+.cat{display:inline-block;color:var(--a);font-weight:700;font-size:13px;margin-bottom:6px}
+.lead .cat{background:var(--a);color:#fff;padding:3px 8px;border-radius:3px}
+.subs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px}
+.subs article .im{aspect-ratio:3/2;border-radius:5px;overflow:hidden;margin-bottom:8px}
+.subs h3{font-size:17px}
+.side h2{font-size:20px;border-bottom:3px solid var(--p);padding-bottom:8px;margin-bottom:6px}
+.side ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.side li{counter-increment:n;display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px;line-height:1.35}
+.side li::before{content:counter(n);font:700 28px/1 "Source Serif 4",serif;color:var(--a);min-width:24px}
+.small{color:var(--mut);font-size:13px;font-weight:400;display:block;margin-top:3px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.subs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main class="w hero">
+<div>
+<a class="lead" href="#"><img src="img/oasis.jpg" alt="Palmeraie et kasbahs au pied des montagnes"><div><span class="cat">Régions</span><h1>Palmeraies du Sud : un programme de 2 milliards de DH pour sauver les oasis</h1><span class="small" style="color:#ddd">Il y a 35 min · Atlas Akhbar</span></div></a>
+<div class="subs" id="subs"></div>
+</div>
+<aside class="side"><h2>Les plus lus</h2><ol id="most"></ol><div class="ad" style="margin-top:18px;min-height:250px">Publicité 300 × 250</div></aside>
+</main>
+
+<style>
+.sec{padding-block:26px;border-top:1px solid var(--line)}
+.sec>.w>h2{font-size:24px;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.sec>.w>h2::after{content:"";flex:1;height:2px;background:var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.blk .big .im{aspect-ratio:16/10;border-radius:5px;overflow:hidden;margin-bottom:10px}
+.blk .big h3{font-size:21px}
+.blk ul{list-style:none;padding:0;margin:10px 0 0}
+.blk li{padding:9px 0;border-top:1px solid var(--line);font-weight:600;font-size:15px}
+.blk h4{margin:0 0 10px;color:var(--p);font-size:15px;text-transform:none}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.vid{background:var(--p2);color:#fff;padding-block:28px}
+.vid h2{font-size:24px;margin-bottom:16px}
+.vrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory}
+.vrow a{scroll-snap-align:start}
+.vrow .im{aspect-ratio:16/9;border-radius:5px;overflow:hidden;position:relative;margin-bottom:8px}
+.vrow .im::after{content:"▶";position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:var(--a);display:grid;place-items:center;font-size:15px}
+.vrow h3{font-size:16px}
+</style>
+<section class="sec"><div class="w"><h2>À lire aussi</h2><div class="grid3" id="blocks"></div></div></section>
+<section class="vid"><div class="w"><h2>Vidéos</h2><div class="vrow" id="vids"></div></div></section>
+
+<style>
+.news{background:var(--soft);padding-block:30px}
+.news .w{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.news h2{font-size:24px}
+.news form{display:flex;gap:8px;flex-wrap:wrap}
+.news input{font:16px Inter;padding:12px 14px;border:1px solid #c9d3d1;border-radius:4px;min-width:240px}
+.news button,.btn{font:600 16px Inter;background:var(--a);color:#fff;border:0;border-radius:4px;padding:12px 20px;cursor:pointer}
+footer{background:#0e1a19;color:#b9c7c5;font-size:14px;padding-block:34px}
+footer .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+footer h4{color:#fff;margin:0 0 10px}
+footer a{display:block;padding:3px 0}
+footer .logo{color:#fff;font-size:28px}
+@media(max-width:700px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ad{display:none}}</style>
+<section class="news"><div class="w"><div><h2>Recevez l'essentiel de l'actu</h2><p style="margin:4px 0 0;color:var(--mut)">Les infos du jour dans votre boîte mail, chaque matin à 7 h.</p></div><form id="nl"><input id="nlmail" type="email" placeholder="Votre e-mail" aria-label="Votre e-mail" required><button>S'abonner</button></form></div></section>
+<footer><div class="w"><div class="cols"><div><span class="logo">Atlas<b style="color:var(--a)">Akhbar</b></span><p>Média d'information fictif créé pour une démonstration. Les articles affichés sont des exemples.</p></div><div><h4>Rubriques</h4><a href="#">Politique</a><a href="#">Économie</a><a href="#">Société</a><a href="#">Sport</a></div><div><h4>Le journal</h4><a href="#">Qui sommes-nous</a><a href="#">Charte éditoriale</a><a href="#">Publicité</a><a href="#">Contact</a></div><div><h4>Suivez-nous</h4><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">WhatsApp</a></div></div><p style="margin-top:24px">© 2026 Digital Motion</p></div></footer>
+
+<script>
+{
+const sub=[["Économie","zellige","Zellige : les coopératives de Fès se lancent dans la vente en ligne","Il y a 1 h"],["Société","news2","Casablanca : les bibliothèques de quartier ouvertes le samedi","Il y a 2 h"],["Économie","site","Habitat : 40 000 logements lancés dans la région Casablanca-Settat","Il y a 3 h"],["Sport","gym1","Sport : la ruée vers les abonnements familiaux en salle","Il y a 4 h"]];
+document.getElementById('subs').innerHTML=sub.map(s=>`<article><a href="#"><div class="im"><img src="img/${s[1]}.jpg" alt=""></div><span class="cat">${s[0]}</span><h3>${s[2]}</h3><span class="small">${s[3]}</span></a></article>`).join('');
+const most=["Météo : alerte orange aux fortes pluies sur six provinces","Bac 2027 : le calendrier officiel des examens publié","Prix des carburants : ce qui change lundi","Tramway : trois nouvelles stations ouvertes à Rabat","Football : le calendrier des matchs de la semaine"];
+document.getElementById('most').innerHTML=most.map(m=>`<li><a href="#">${m}<span class="small">Société</span></a></li>`).join('');
+const bl=[["Économie","meeting","Start-up : une levée de fonds record pour une fintech de Casablanca",["Bourse : le marché termine la semaine en hausse","Tourisme : 1,2 million d'arrivées en novembre","PME : un guichet unique pour l'export"]],["Culture","zellige","Patrimoine : la restauration des fontaines de la médina s'achève",["Festival du film : la sélection dévoilée","Musique gnaoua : une tournée dans 8 villes","Livres : les sorties de la semaine"]],["Société","grads","Universités : 30 % d'étudiants en plus dans les filières numériques",["Santé : nouveaux horaires des centres de soins","Transport : les bus électriques arrivent à Agadir","Éducation : la rentrée en chiffres"]]];
+document.getElementById('blocks').innerHTML=bl.map(b=>`<div class="blk"><h4>${b[0]}</h4><a class="big" href="#"><div class="im"><img src="img/${b[1]}.jpg" alt=""></div><h3>${b[2]}</h3></a><ul>${b[3].map(x=>`<li><a href="#">${x}</a></li>`).join('')}</ul></div>`).join('');
+const v=[["food","Cuisine : la recette de la pastilla en 3 minutes"],["oasis","Reportage : une journée dans la palmeraie"],["site","Chantier : le nouveau pont vu du ciel"],["news1","Revue de presse du vendredi"]];
+document.getElementById('vids').innerHTML=v.map(x=>`<a href="#"><div class="im"><img src="img/${x[0]}.jpg" alt=""></div><h3>${x[1]}</h3></a>`).join('');
+document.getElementById('date').textContent=new Date().toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.getElementById('nl').addEventListener('submit',e=>{e.preventDefault();e.target.innerHTML='<b>Merci ! Inscription enregistrée (démo).</b>'});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

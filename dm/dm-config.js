@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"news-dm","name":"Atlas Akhbar","niche":{"en":"News & media","fr":"Actualités & médias","ar":"الأخبار والإعلام"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
